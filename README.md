@@ -1,9 +1,14 @@
-# Hi, I'm Shivam Singh
+# Hi, I'm Shivam Singh 👋
 
-AI Engineering student building LLM-powered tools and agentic systems. Currently working with LangChain, MCP servers, and Groq. Also exploring Blockchain development with Solidity.
+**AI Engineering Master's Student @ RPTU** | Building LLM-powered tools, agentic systems, and production ML services.
 
-Open to collaborating on Python and open source AI projects.
-doing my masters in RPTU
+### What I'm Working With
+- **Agentic AI & LLMs:** LangChain, MCP (Model Context Protocol) servers, Groq
+- **ML & Backend:** Python, FastAPI, XGBoost, SentenceTransformers, Docker, Google Cloud Run
+- **Exploring:** Smart contracts & Blockchain development with Solidity
 
 
-Reach me at Shivamsingh8461@outlook.com
+
+### Connect & Collaborate
+Open to collaborating on **Python**, **Agentic AI**, and **open-source ML** projects.  
+📫 **Reach me:** [Shivamsingh8461@outlook.com](mailto:Shivamsingh8461@outlook.com)
